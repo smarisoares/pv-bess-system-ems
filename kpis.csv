@@ -1,6 +1,0 @@
-,Cost [R$],Grid import [kWh],Import at peak [kWh],Export [kWh],PV self-consumption [%],Self-sufficiency [%],Battery cycles [-],Round-trip losses [kWh],Saving vs no battery [R$]
-No battery,4.11,13.469,7.37,24.356,23.922,36.25,0.0,0.0,0.0
-Rule-based,0.305,6.344,3.272,18.988,40.69,69.974,1.397,0.643,3.805
-Day-ahead MILP,0.242,7.148,2.734,19.792,38.179,66.168,1.397,0.643,3.869
-MPC,-0.069,6.344,2.525,18.988,40.69,69.974,1.397,0.643,4.179
-Perfect foresight,-0.069,6.344,2.525,18.988,40.69,69.974,1.397,0.643,4.179
