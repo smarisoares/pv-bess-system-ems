@@ -1,0 +1,5 @@
+,Mean daily saving [R$],Std [R$],Share of ideal saving [%]
+Rule-based,3.818,0.048,91.361
+Day-ahead MILP,3.841,0.115,91.905
+MPC,4.167,0.034,99.718
+Perfect foresight,4.179,0.0,100.0
